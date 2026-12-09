@@ -1,0 +1,7 @@
+[package]
+name = "clrhanul-web"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+html-assm = { path="./html-assm" }

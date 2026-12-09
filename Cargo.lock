@@ -3,5 +3,12 @@
 version = 4
 
 [[package]]
-name = "clrhanul-api"
+name = "clrhanul-web"
+version = "0.1.0"
+dependencies = [
+ "html-assm",
+]
+
+[[package]]
+name = "html-assm"
 version = "0.1.0"
